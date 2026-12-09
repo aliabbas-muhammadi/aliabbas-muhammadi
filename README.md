@@ -117,7 +117,7 @@ Merged pull requests across **1 repository** — **2 contributions** and countin
 <!-- CONTRIBUTIONS:END -->
 
 <!-- INREVIEW:START -->
-**In review:** [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142)
+**In review:** [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [litellm #57349](https://github.com/BerriAI/litellm/pull/57349) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [last30days-skill #1852](https://github.com/mvanhorn/last30days-skill/pull/1852)
 <!-- INREVIEW:END -->
 
 ## Stack
