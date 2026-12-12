@@ -113,7 +113,7 @@ Merged pull requests across **2 repositories** — **3 contributions** and count
 
 | Repository | Stars | PRs | Latest |
 | --- | --- | --- | --- |
-| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 83.3k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
+| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 83.6k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
 | [**recharts**](https://github.com/recharts/recharts) | ⭐ 27.9k | 2 | [#7653](https://github.com/recharts/recharts/pull/7653) — docs: fix dead UMD install links in README |
 <!-- CONTRIBUTIONS:END -->
 
