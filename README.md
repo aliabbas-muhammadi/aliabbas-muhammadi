@@ -11,7 +11,7 @@
 
 ## Hi, I'm Ali
 
-Full-stack, mobile and AI engineer in Melbourne, finishing an IT & Commerce double degree at Monash University (2026). I build search and AI systems end to end and measure them: answers that cite their source or abstain, semantic caches checked for wrong hits rather than just hit rate, and offline-first apps that never show a half-downloaded book.
+Full-stack, mobile and AI engineer in Melbourne, finishing an IT & Commerce double degree at Monash University. I build search and AI systems end to end and measure them: answers that cite their source or abstain, semantic caches checked for wrong hits rather than just hit rate, and offline-first apps that never show a half-downloaded book.
 
 Right now I run [Shia Library](https://shialibrary.com), a search platform over ~315,000 ingested hadith records (41 books published so far), live on the web, the App Store and Google Play from one backend I designed, built and operate alone.
 
@@ -50,7 +50,7 @@ Hybrid BM25 and embedding retrieval, answered by Claude with native citations, s
 <h3><a href="https://alimuhammadi.com/work/llm-gateway">LLM Gateway (Veritas)</a></h3>
 
 <sub>Solo · public playground</sub><br>
-A semantic cache measured on the number most caches don't report: the precision of its hits. A two-tier guard lifts cache-hit precision from 0.48 to 1.00 at 0% false positives on a 75-pair adversarial set, and CI fails the build if the false-positive rate rises above its budget.
+On a 75-pair adversarial set, 13 of 25 semantic cache hits were wrong. The two-stage guard blocked all 13, but the cache still missed 19 of 31 valid matches. Run <code>npm run eval -- --explain</code> to inspect each decision without API keys.
 
 <a href="https://gateway.alimuhammadi.com">Live demo</a> · <a href="https://github.com/aliabbas-muhammadi/veritas">Code</a> · <a href="https://alimuhammadi.com/work/llm-gateway">Case study</a>
 
@@ -112,6 +112,8 @@ Bitemporal memory for agents: every fact records when it became true and when it
 
 [**last30days**](https://github.com/mvanhorn/last30days-skill/pull/1852) · I fixed a SQL query where one frequently seen link could fill all six results. A regression test reproduces it with eight searches.
 
+[**docassemble**](https://github.com/jhpyle/docassemble/pull/1033) · I traced a database pool error to an OCR task calling itself. In a local reproduction, the fix returned both pages of text in order using one application context.
+
 <!-- CONTRIBUTIONS:START -->
 Merged pull requests across **4 repositories** — **5 contributions** and counting.
 
@@ -124,7 +126,7 @@ Merged pull requests across **4 repositories** — **5 contributions** and count
 <!-- CONTRIBUTIONS:END -->
 
 <!-- INREVIEW:START -->
-**In review:** [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [react-native #60910](https://github.com/react/react-native/pull/60910)
+**In review:** [swift-algorithms #304](https://github.com/apple/swift-algorithms/pull/304) · [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [react-native #60910](https://github.com/react/react-native/pull/60910) · [test262 #5228](https://github.com/tc39/test262/pull/5228)
 <!-- INREVIEW:END -->
 
 ## Stack
