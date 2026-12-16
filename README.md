@@ -108,6 +108,10 @@ Bitemporal memory for agents: every fact records when it became true and when it
 
 ## Open-source contributions
 
+[**TC39 Test262**](https://github.com/tc39/test262/pull/5224) · I traced five date tests to a time zone assumption, checked the fix across 418 zones in Node and [verified it on seven JavaScript engines](https://github.com/tc39/test262/actions/runs/49669248144).
+
+[**last30days**](https://github.com/mvanhorn/last30days-skill/pull/1852) · I fixed a SQL query where one frequently seen link could fill all six results. A regression test reproduces it with eight searches.
+
 <!-- CONTRIBUTIONS:START -->
 Merged pull requests across **4 repositories** — **5 contributions** and counting.
 
