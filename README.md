@@ -108,25 +108,25 @@ Bitemporal memory for agents: every fact records when it became true and when it
 
 ## Open-source contributions
 
-[**TC39 Test262**](https://github.com/tc39/test262/pull/5224) · I traced five date tests to a time zone assumption, checked the fix across 418 zones in Node and [verified it on seven JavaScript engines](https://github.com/tc39/test262/actions/runs/49669248144).
+[**TC39 Test262**](https://github.com/tc39/test262/pull/5224) · I traced five date tests to a time zone assumption, checked the fix across 418 zones in Node and [verified it on seven JavaScript engines](https://github.com/tc39/test262/actions/runs/49669248144). I also [fixed a `matchAll` test](https://github.com/tc39/test262/pull/5228) that passed even when the engine threw before reading the property it was meant to check.
 
 [**last30days**](https://github.com/mvanhorn/last30days-skill/pull/1852) · I fixed a SQL query where one frequently seen link could fill all six results. A regression test reproduces it with eight searches.
 
 [**docassemble**](https://github.com/jhpyle/docassemble/pull/1033) · I traced a database pool error to an OCR task calling itself. In a local reproduction, the fix returned both pages of text in order using one application context.
 
 <!-- CONTRIBUTIONS:START -->
-Merged pull requests across **4 repositories** — **5 contributions** and counting.
+Merged pull requests across **4 repositories** — **6 contributions** and counting.
 
 | Repository | Stars | PRs | Latest |
 | --- | --- | --- | --- |
 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 84.9k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
 | [**recharts**](https://github.com/recharts/recharts) | ⭐ 27.9k | 2 | [#7653](https://github.com/recharts/recharts/pull/7653) — docs: fix dead UMD install links in README |
-| [**test262**](https://github.com/tc39/test262) | ⭐ 2.9k | 1 | [#5224](https://github.com/tc39/test262/pull/5224) — Make Date.prototype.toISOString limit tests timezone… |
+| [**test262**](https://github.com/tc39/test262) | ⭐ 2.9k | 2 | [#5228](https://github.com/tc39/test262/pull/5228) — Check that String.prototype.matchAll reads a non-cal… |
 | [**docassemble**](https://github.com/jhpyle/docassemble) | ⭐ 1k | 1 | [#1033](https://github.com/jhpyle/docassemble/pull/1033) — Fix infinite recursion in ocr_finalize background ta… |
 <!-- CONTRIBUTIONS:END -->
 
 <!-- INREVIEW:START -->
-**In review:** [swift-algorithms #304](https://github.com/apple/swift-algorithms/pull/304) · [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [react-native #60910](https://github.com/react/react-native/pull/60910) · [test262 #5228](https://github.com/tc39/test262/pull/5228)
+**In review:** [swift-algorithms #304](https://github.com/apple/swift-algorithms/pull/304) · [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [react-native #60910](https://github.com/react/react-native/pull/60910)
 <!-- INREVIEW:END -->
 
 ## Stack
