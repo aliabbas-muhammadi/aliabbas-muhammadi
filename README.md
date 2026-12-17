@@ -114,6 +114,8 @@ Bitemporal memory for agents: every fact records when it became true and when it
 
 [**docassemble**](https://github.com/jhpyle/docassemble/pull/1033) · I traced a database pool error to an OCR task calling itself. In a local reproduction, the fix returned both pages of text in order using one application context.
 
+[**LiteLLM · credited contribution**](https://github.com/BerriAI/litellm/pull/57554) · I [proposed a fix](https://github.com/BerriAI/litellm/pull/57349) for a Prometheus metric that counted pre-call guardrail time as proxy overhead. The maintainer credited my earlier work in the merged fix.
+
 <!-- CONTRIBUTIONS:START -->
 Merged pull requests across **4 repositories** — **6 contributions** and counting.
 
