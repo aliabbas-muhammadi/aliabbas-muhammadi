@@ -121,14 +121,14 @@ Merged pull requests across **4 repositories** — **6 contributions** and count
 
 | Repository | Stars | PRs | Latest |
 | --- | --- | --- | --- |
-| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 85.7k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
+| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 86k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
 | [**recharts**](https://github.com/recharts/recharts) | ⭐ 27.9k | 2 | [#7653](https://github.com/recharts/recharts/pull/7653) — docs: fix dead UMD install links in README |
 | [**test262**](https://github.com/tc39/test262) | ⭐ 2.9k | 2 | [#5228](https://github.com/tc39/test262/pull/5228) — Check that String.prototype.matchAll reads a non-cal… |
 | [**docassemble**](https://github.com/jhpyle/docassemble) | ⭐ 1k | 1 | [#1033](https://github.com/jhpyle/docassemble/pull/1033) — Fix infinite recursion in ocr_finalize background ta… |
 <!-- CONTRIBUTIONS:END -->
 
 <!-- INREVIEW:START -->
-**In review:** [swift-algorithms #304](https://github.com/apple/swift-algorithms/pull/304) · [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [react-native #60910](https://github.com/react/react-native/pull/60910)
+**In review:** [swift-algorithms #304](https://github.com/apple/swift-algorithms/pull/304) · [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [deepeval #4207](https://github.com/confident-ai/deepeval/pull/4207) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [ufoLib2 #485](https://github.com/fonttools/ufoLib2/pull/485) · [docassemble #1035](https://github.com/jhpyle/docassemble/pull/1035) · [react-native #60910](https://github.com/react/react-native/pull/60910)
 <!-- INREVIEW:END -->
 
 ## Stack
