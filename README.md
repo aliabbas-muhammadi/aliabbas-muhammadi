@@ -121,8 +121,8 @@ Merged pull requests across **4 repositories** — **6 contributions** and count
 
 | Repository | Stars | PRs | Latest |
 | --- | --- | --- | --- |
-| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 86.6k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
-| [**recharts**](https://github.com/recharts/recharts) | ⭐ 27.9k | 2 | [#7653](https://github.com/recharts/recharts/pull/7653) — docs: fix dead UMD install links in README |
+| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 86.9k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
+| [**recharts**](https://github.com/recharts/recharts) | ⭐ 28k | 2 | [#7653](https://github.com/recharts/recharts/pull/7653) — docs: fix dead UMD install links in README |
 | [**test262**](https://github.com/tc39/test262) | ⭐ 2.9k | 2 | [#5228](https://github.com/tc39/test262/pull/5228) — Check that String.prototype.matchAll reads a non-cal… |
 | [**docassemble**](https://github.com/jhpyle/docassemble) | ⭐ 1k | 1 | [#1033](https://github.com/jhpyle/docassemble/pull/1033) — Fix infinite recursion in ocr_finalize background ta… |
 <!-- CONTRIBUTIONS:END -->
