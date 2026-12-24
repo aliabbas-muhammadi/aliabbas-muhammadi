@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="Ali Abbas, full-stack, mobile and AI engineer in Melbourne. I turn messy information into products people rely on. Shia Library: ~315k hadith records ingested, 41 books published live, 4,900+ automated tests, 91% of claims grounded on a 30-question eval, live on web, iOS and Android." src="assets/banner-light.png" width="100%">
+  <img alt="Ali Abbas, full-stack, mobile and AI engineer in Melbourne. I turn messy information into products people rely on. Shia Library: ~360k hadith records ingested, 79 books published live, 4,900+ automated tests, 91% of claims grounded on a 30-question eval, live on web, iOS and Android." src="assets/banner-light.png" width="100%">
 </picture>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 Full-stack, mobile and AI engineer in Melbourne, finishing an IT & Commerce double degree at Monash University. I build search and AI systems end to end and measure them: answers that cite their source or abstain, semantic caches checked for wrong hits rather than just hit rate, and offline-first apps that never show a half-downloaded book.
 
-Right now I run [Shia Library](https://shialibrary.com), a search platform over ~315,000 ingested hadith records (41 books published so far), live on the web, the App Store and Google Play from one backend I designed, built and operate alone.
+Right now I run [Shia Library](https://shialibrary.com), a search platform over ~360,000 ingested hadith records (79 books published so far), live on the web, the App Store and Google Play from one backend I designed, built and operate alone.
 
 ## Featured work
 
@@ -102,7 +102,7 @@ Bitemporal memory for agents: every fact records when it became true and when it
 
 | Project | What you can do | Open |
 | --- | --- | --- |
-| [Shia Library](https://alimuhammadi.com/work/shia-library) | Search 41 books of hadith in Arabic or English, with or without diacritics. The iOS and Android apps keep downloaded books readable offline. | [Open](https://shialibrary.com)<br>[App&nbsp;Store](https://alimuhammadi.com/go/shia-library/ios)<br>[Google&nbsp;Play](https://alimuhammadi.com/go/shia-library/android) |
+| [Shia Library](https://alimuhammadi.com/work/shia-library) | Search 79 books of hadith in Arabic or English, with or without diacritics. The iOS and Android apps keep downloaded books readable offline. | [Open](https://shialibrary.com)<br>[App&nbsp;Store](https://alimuhammadi.com/go/shia-library/ios)<br>[Google&nbsp;Play](https://alimuhammadi.com/go/shia-library/android) |
 | [Citation-Grounded RAG](https://alimuhammadi.com/work/citation-rag) | Ask about the U.S. Constitution, the Bill of Rights or the Federalist Papers. Every sentence links to the passage it came from, and a question the documents can't answer gets no answer rather than a guess. | [Ask&nbsp;it](https://ask.alimuhammadi.com) |
 | [LLM Gateway (Veritas)](https://alimuhammadi.com/work/llm-gateway) | A guided tour of the gateway: a paraphrase served from cache at $0, a negation blocked by the guard, and a forced provider outage rescued by failover, with live metrics. | [Try&nbsp;it](https://gateway.alimuhammadi.com) |
 
