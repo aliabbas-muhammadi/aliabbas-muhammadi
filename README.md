@@ -110,6 +110,8 @@ Bitemporal memory for agents: every fact records when it became true and when it
 
 [**TC39 Test262**](https://github.com/tc39/test262/pull/5224) · I traced five date tests to a time zone assumption, checked the fix across 418 zones in Node and [verified it on seven JavaScript engines](https://github.com/tc39/test262/actions/runs/49669248144). I also [fixed a `matchAll` test](https://github.com/tc39/test262/pull/5228) that passed even when the engine threw before reading the property it was meant to check.
 
+[**FormatJS**](https://github.com/formatjs/formatjs/pull/8690) · I fixed a base-10 logarithm in its decimal library that came out 1 too low for every number with exactly 16 significant digits. I compared the fix with `Math.log10` on 21,000 random numbers and found no differences.
+
 [**last30days**](https://github.com/mvanhorn/last30days-skill/pull/1852) · I fixed a SQL query where one frequently seen link could fill all six results. A regression test reproduces it with eight searches.
 
 [**docassemble**](https://github.com/jhpyle/docassemble/pull/1033) · I traced a database pool error to an OCR task calling itself. In a local reproduction, the fix returned both pages of text in order using one application context.
