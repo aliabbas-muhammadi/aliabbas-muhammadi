@@ -118,6 +118,8 @@ Bitemporal memory for agents: every fact records when it became true and when it
 
 [**LiteLLM**](https://github.com/BerriAI/litellm/pull/57554) · The maintainer credited [my fix](https://github.com/BerriAI/litellm/pull/57349) for a Prometheus metric that counted pre-call guardrail time as proxy overhead. I also [co-authored the correction](https://github.com/BerriAI/litellm/pull/59340) to its help text. The histogram records seconds, but the description said milliseconds.
 
+[**Ethereum.org**](https://github.com/ethereum/ethereum-org-website/pull/19652) · I [reported broken links](https://github.com/ethereum/ethereum-org-website/issues/19089) in the developer docs. The maintainers fixed the one that still applied and credited me.
+
 <!-- CONTRIBUTIONS:START -->
 Merged pull requests across **4 repositories** — **6 contributions** and counting.
 
