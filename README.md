@@ -121,18 +121,20 @@ Bitemporal memory for agents: every fact records when it became true and when it
 [**Ethereum.org**](https://github.com/ethereum/ethereum-org-website/pull/19652) · I [reported broken links](https://github.com/ethereum/ethereum-org-website/issues/19089) in the developer docs. The maintainers fixed the one that still applied and credited me.
 
 <!-- CONTRIBUTIONS:START -->
-Merged pull requests across **4 repositories** — **6 contributions** and counting.
+Merged pull requests across **6 repositories** — **9 contributions** and counting.
 
 | Repository | Stars | PRs | Latest |
 | --- | --- | --- | --- |
-| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 88.5k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
+| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 88.8k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
 | [**recharts**](https://github.com/recharts/recharts) | ⭐ 28k | 2 | [#7653](https://github.com/recharts/recharts/pull/7653) — docs: fix dead UMD install links in README |
+| [**formatjs**](https://github.com/formatjs/formatjs) | ⭐ 14.8k | 1 | [#8690](https://github.com/formatjs/formatjs/pull/8690) — fix(@formatjs/bigdecimal): correct log10 of numbers … |
 | [**test262**](https://github.com/tc39/test262) | ⭐ 2.9k | 2 | [#5228](https://github.com/tc39/test262/pull/5228) — Check that String.prototype.matchAll reads a non-cal… |
+| [**CrossHair**](https://github.com/pschanely/CrossHair) | ⭐ 1.4k | 2 | [#788](https://github.com/pschanely/CrossHair/pull/788) — Match CPython in math.copysign, gcd and float checks |
 | [**docassemble**](https://github.com/jhpyle/docassemble) | ⭐ 1k | 1 | [#1033](https://github.com/jhpyle/docassemble/pull/1033) — Fix infinite recursion in ocr_finalize background ta… |
 <!-- CONTRIBUTIONS:END -->
 
 <!-- INREVIEW:START -->
-**In review:** [swift-algorithms #304](https://github.com/apple/swift-algorithms/pull/304) · [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [deepeval #4207](https://github.com/confident-ai/deepeval/pull/4207) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [ufoLib2 #485](https://github.com/fonttools/ufoLib2/pull/485) · [docassemble #1035](https://github.com/jhpyle/docassemble/pull/1035) · [react-native #60910](https://github.com/react/react-native/pull/60910)
+**In review:** [typeguard #697](https://github.com/agronholm/typeguard/pull/697) · [swift-algorithms #304](https://github.com/apple/swift-algorithms/pull/304) · [litellm #37272](https://github.com/BerriAI/litellm/pull/37272) · [deepeval #3073](https://github.com/confident-ai/deepeval/pull/3073) · [deepeval #4207](https://github.com/confident-ai/deepeval/pull/4207) · [drizzle-orm #6142](https://github.com/drizzle-team/drizzle-orm/pull/6142) · [ufoLib2 #485](https://github.com/fonttools/ufoLib2/pull/485) · [docassemble #1035](https://github.com/jhpyle/docassemble/pull/1035) · [captum #2024](https://github.com/meta-pytorch/captum/pull/2024) · [Ax #5391](https://github.com/meta/Ax/pull/5391) · [jscodeshift #786](https://github.com/meta/jscodeshift/pull/786) · [prophet #2850](https://github.com/meta/prophet/pull/2850) · [peggy #711](https://github.com/peggyjs/peggy/pull/711) · [CrossHair #790](https://github.com/pschanely/CrossHair/pull/790) · [CrossHair #813](https://github.com/pschanely/CrossHair/pull/813) · [react-native #60910](https://github.com/react/react-native/pull/60910) · [RecBole #2262](https://github.com/RUCAIBox/RecBole/pull/2262)
 <!-- INREVIEW:END -->
 
 ## Stack
