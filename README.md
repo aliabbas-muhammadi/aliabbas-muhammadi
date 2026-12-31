@@ -112,6 +112,8 @@ Bitemporal memory for agents: every fact records when it became true and when it
 
 [**FormatJS**](https://github.com/formatjs/formatjs/pull/8690) · I fixed a base-10 logarithm in its decimal library that came out 1 too low for every number with exactly 16 significant digits. I compared the fix with `Math.log10` on 21,000 random numbers and found no differences.
 
+[**CrossHair**](https://github.com/pschanely/CrossHair/pull/788) · It searches for inputs that break Python code. I fixed standard library calls that crashed it or behaved differently from real Python, in `math`, [`functools`](https://github.com/pschanely/CrossHair/pull/790), and [`hashlib` and `hmac`](https://github.com/pschanely/CrossHair/pull/789). All three were tested on Python 3.10 to 3.15.
+
 [**last30days**](https://github.com/mvanhorn/last30days-skill/pull/1852) · I fixed a SQL query where one frequently seen link could fill all six results. A regression test reproduces it with eight searches.
 
 [**docassemble**](https://github.com/jhpyle/docassemble/pull/1033) · I traced a database pool error to an OCR task calling itself. In a local reproduction, the fix returned both pages of text in order using one application context.
