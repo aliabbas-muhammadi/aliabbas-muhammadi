@@ -127,7 +127,7 @@ Merged pull requests across **9 repositories** — **15 contributions** and coun
 
 | Repository | Stars | PRs | Latest |
 | --- | --- | --- | --- |
-| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 89.2k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
+| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | ⭐ 89.4k | 1 | [#1852](https://github.com/mvanhorn/last30days-skill/pull/1852) — fix(library): limit store search by finding, not per… |
 | [**recharts**](https://github.com/recharts/recharts) | ⭐ 28k | 2 | [#7653](https://github.com/recharts/recharts/pull/7653) — docs: fix dead UMD install links in README |
 | [**formatjs**](https://github.com/formatjs/formatjs) | ⭐ 14.8k | 1 | [#8690](https://github.com/formatjs/formatjs/pull/8690) — fix(@formatjs/bigdecimal): correct log10 of numbers … |
 | [**folium**](https://github.com/python-visualization/folium) | ⭐ 7.4k | 2 | [#2607](https://github.com/python-visualization/folium/pull/2607) — Draw the rest of the map when HeatMapWithTime has no… |
